@@ -52,3 +52,36 @@ Instead of having to define thr macro name any time when working with a large nu
 ```
 #include "Boolean.h"
 ```
+
+**SHARING FUNCTION PROTOTYPES** 
+
+Shaering function prototypes is done to solve the problem of having function definitons in one sourcefile which you would want to use in another source file 
+
+Example 
+**header.h**
+```
+void hex(int bar)
+```
+**main.c**
+```
+#include "header.h"
+int main (void){
+	hex(1);
+	return 0;
+	
+}
+```
+**fun.c**
+```
+#include "header.h"
+typedef struct{
+	int x;
+	int y;
+	
+}t_struct;
+
+int hex(t_struct * p_bar){
+	 printf("%x %x\n", p_bar->x, p_bar->y);
+
+}
+```
