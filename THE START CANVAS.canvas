@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"321b1b5f93d4a086","type":"file","file":"START/NODE.JS  INTRODUCTION AND MAIN TOPICS FOR DISSCUSIONS.md","x":-360,"y":-1080,"width":400,"height":400},
+		{"id":"fe0526ed212ba7f9","type":"file","file":"START/javascript.md","x":-960,"y":-1200,"width":400,"height":400},
+		{"id":"108bbf3c9b05e620","type":"file","file":"START/thread.md","x":320,"y":160,"width":400,"height":400},
+		{"id":"ebbc3c7c1420e46b","type":"file","file":"START/NODE.JS  INTRODUCTION AND MAIN TOPICS FOR DISSCUSIONS.md","x":560,"y":-520,"width":440,"height":400},
+		{"id":"a2131e3df84cb10a","type":"file","file":"START/http.agent.md","x":-1160,"y":-360,"width":560,"height":400},
+		{"id":"1f4028c7cf6f260b","type":"file","file":"START/HOW OPERATING SYSTEMS WORKS USING THE OSTEP BOOK/INTRODUCTION TO OPERATING SYSTEMS.md","x":360,"y":-1260,"width":500,"height":400},
+		{"id":"dcce274b30ea1e7f","type":"file","file":"START/node.js CORE MODELS.md","x":-400,"y":-40,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"14dc84008bc503ed","fromNode":"ebbc3c7c1420e46b","fromSide":"left","toNode":"321b1b5f93d4a086","toSide":"right"},
+		{"id":"351337f47b55c03c","fromNode":"dcce274b30ea1e7f","fromSide":"top","toNode":"321b1b5f93d4a086","toSide":"bottom"},
+		{"id":"9c1e0753a4e66f3d","fromNode":"1f4028c7cf6f260b","fromSide":"left","toNode":"321b1b5f93d4a086","toSide":"right"},
+		{"id":"94ffd9321b01a8ee","fromNode":"fe0526ed212ba7f9","fromSide":"right","toNode":"321b1b5f93d4a086","toSide":"left"},
+		{"id":"f21fe7650a6105d9","fromNode":"108bbf3c9b05e620","fromSide":"left","toNode":"1f4028c7cf6f260b","toSide":"bottom"},
+		{"id":"29061b790881e48c","fromNode":"108bbf3c9b05e620","fromSide":"left","toNode":"dcce274b30ea1e7f","toSide":"right"},
+		{"id":"d258a15502c6bc26","fromNode":"108bbf3c9b05e620","fromSide":"top","toNode":"321b1b5f93d4a086","toSide":"bottom"},
+		{"id":"3701274d4c00a500","fromNode":"a2131e3df84cb10a","fromSide":"right","toNode":"321b1b5f93d4a086","toSide":"left"},
+		{"id":"bbb714e0433ec596","fromNode":"fe0526ed212ba7f9","fromSide":"bottom","toNode":"a2131e3df84cb10a","toSide":"top"}
+	]
+}
