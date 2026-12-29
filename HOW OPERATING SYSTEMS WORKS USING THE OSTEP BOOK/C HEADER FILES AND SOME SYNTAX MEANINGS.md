@@ -85,3 +85,4 @@ int hex(t_struct * p_bar){
 
 }
 ```
+in case you are confused about the star (*) syntax  used in the code above move to [[POINTERS IN C]]  
